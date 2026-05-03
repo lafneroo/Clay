@@ -1,0 +1,65 @@
+[gd_scene load_steps=8 format=3 uid="uid://d1vdy86egghkq"]
+
+[ext_resource type="Texture2D" uid="uid://d3ivrliuqmpdr" path="res://sprite/parallax/forest/forest_sky.png" id="1_4bxho"]
+[ext_resource type="Script" uid="uid://7r3pm4lodlq4" path="res://scripts/parallax_background.gd" id="1_toncw"]
+[ext_resource type="Texture2D" uid="uid://dulrikflsap0y" path="res://sprite/parallax/forest/forest_mountain.png" id="2_toncw"]
+[ext_resource type="Texture2D" uid="uid://bh2rulsq7wiod" path="res://sprite/parallax/forest/forest_back.png" id="3_54nxl"]
+[ext_resource type="Texture2D" uid="uid://cqfebj3eu38ug" path="res://sprite/parallax/forest/forest_mid.png" id="4_71t8s"]
+[ext_resource type="Texture2D" uid="uid://b48t2crqr7cai" path="res://sprite/parallax/forest/forest_short.png" id="5_racgc"]
+[ext_resource type="Texture2D" uid="uid://cwfumbkpafa3k" path="res://sprite/parallax/forest/forest_long.png" id="6_g4det"]
+
+[node name="ParallaxBackground" type="ParallaxBackground"]
+script = ExtResource("1_toncw")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.1, 1)
+motion_mirroring = Vector2(1152.755, 0)
+
+[node name="ForestSky" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(575.5, 321.99997)
+scale = Vector2(0.60684204, 0.53833336)
+texture = ExtResource("1_4bxho")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.2, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="ForestMountain" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(576.49994, 331)
+scale = Vector2(0.30342102, 0.26666665)
+texture = ExtResource("2_toncw")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.3, 1)
+motion_mirroring = Vector2(1146.49, 0)
+
+[node name="ForestBack" type="Sprite2D" parent="ParallaxLayer3"]
+position = Vector2(576.99994, 321)
+scale = Vector2(0.30315787, 0.27166665)
+texture = ExtResource("3_54nxl")
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.5, 1)
+motion_mirroring = Vector2(1150.66, 0)
+
+[node name="ForestMid" type="Sprite2D" parent="ParallaxLayer4"]
+position = Vector2(574.5, 325.49997)
+scale = Vector2(0.30289474, 0.26875)
+texture = ExtResource("4_71t8s")
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152.595, 0)
+
+[node name="ForestShort" type="Sprite2D" parent="ParallaxLayer5"]
+position = Vector2(575, 325.99997)
+scale = Vector2(0.30368418, 0.26916665)
+texture = ExtResource("5_racgc")
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(1147.005, 0)
+
+[node name="ForestLong" type="Sprite2D" parent="ParallaxLayer6"]
+position = Vector2(576.5, 327.5)
+scale = Vector2(0.30184212, 0.5341667)
+texture = ExtResource("6_g4det")

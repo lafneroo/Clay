@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://di5uwaofjw5wd"]
+
+[ext_resource type="Script" uid="uid://b0wovl1m42t2m" path="res://scripts/menu.gd" id="1_wd6lm"]
+[ext_resource type="Texture2D" uid="uid://dvhtrs5i84jpk" path="res://sprite/Buttons Pixel Animation Pack/play/72px/play01.png" id="2_nuiae"]
+[ext_resource type="Texture2D" uid="uid://6tnis2nj6wb3" path="res://sprite/Buttons Pixel Animation Pack/play/72px/play03.png" id="3_pb5j1"]
+[ext_resource type="Texture2D" uid="uid://nlvb0qxyty6l" path="res://sprite/Buttons Pixel Animation Pack/play/72px/play02.png" id="4_6fejx"]
+[ext_resource type="Texture2D" uid="uid://bbmonn2m1omvo" path="res://sprite/Buttons Pixel Animation Pack/back/72px/back01.png" id="5_akoio"]
+[ext_resource type="Texture2D" uid="uid://xkmpvwa828fy" path="res://sprite/Buttons Pixel Animation Pack/back/72px/back03.png" id="6_ho73k"]
+[ext_resource type="Texture2D" uid="uid://3n2khe4ctw1k" path="res://sprite/Buttons Pixel Animation Pack/back/72px/back02.png" id="7_dyuxe"]
+[ext_resource type="PackedScene" uid="uid://d1vdy86egghkq" path="res://scene/parallax_background.tscn" id="8_8of67"]
+
+[node name="menu" type="Node2D" unique_id=1364633597]
+script = ExtResource("1_wd6lm")
+
+[node name="play" type="TextureButton" parent="." unique_id=540914594]
+offset_left = 79.0
+offset_top = 387.0
+offset_right = 223.0
+offset_bottom = 459.0
+texture_normal = ExtResource("2_nuiae")
+texture_pressed = ExtResource("3_pb5j1")
+texture_hover = ExtResource("4_6fejx")
+
+[node name="quit" type="TextureButton" parent="." unique_id=601253906]
+offset_left = 79.0
+offset_top = 459.0
+offset_right = 223.0
+offset_bottom = 531.0
+texture_normal = ExtResource("5_akoio")
+texture_pressed = ExtResource("6_ho73k")
+texture_hover = ExtResource("7_dyuxe")
+
+[node name="ParallaxBackground" parent="." unique_id=466238844 instance=ExtResource("8_8of67")]
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
